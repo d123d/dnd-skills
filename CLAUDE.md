@@ -1,0 +1,3 @@
+# Claude Code instructions
+
+Before starting or resuming repository work, read [AGENTS.md](AGENTS.md) and the [authoritative workspace development policy](https://github.com/d123d/ai-docs/blob/main/WORKSPACE.md#default-development-and-validation-policy-owner-directive-2026-12-15). Apply document-first, proportionate validation to agent knowledge content; retain targeted executable and functional agent testing where applicable, security/privacy safeguards, and project-specific acceptance criteria. Commit, publish and merge authorized safe nonconflicting changes without unrelated validation gates. Follow current repository ownership and permissions; do not duplicate the shared policy.
